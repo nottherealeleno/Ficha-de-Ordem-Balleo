@@ -1,6 +1,6 @@
-# Ficha Ordem Paranormal Balleo (v0.21)
+# Ficha de Ordem Balleo (v0.22)
 
-Monta e acompanha fichas de Ordem Paranormal RPG no navegador.
+Monta e acompanha fichas de RPG no navegador.
 
 Os dados ficam salvos só no navegador de quem usa.
 
