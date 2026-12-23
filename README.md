@@ -1,4 +1,4 @@
-# Ficha de Ordem Balleo (v0.22)
+# Ficha de Ordem Balleo (v0.23)
 
 Monta e acompanha fichas de RPG no navegador.
 
